@@ -1,10 +1,10 @@
 const modal = document.querySelector('#modal');
 const priceLabels = {
   ringtone: { en: 'NPR 10', ne: 'रु २९' },
-  aangan: { en: 'NPR 10', ne: 'रु १००' },
-  haveli: { en: 'NPR 10', ne: 'रु १००' },
-  night: { en: 'NPR 10', ne: 'रु १००' },
-  combo: { en: 'NPR 60', ne: 'रु ३००' }
+  aangan: { en: 'NPR 10', ne: 'रु १०' },
+  haveli: { en: 'NPR 10', ne: 'रु १०' },
+  night: { en: 'NPR 10', ne: 'रु १०' },
+  combo: { en: 'NPR 60', ne: 'रु ६०' }
 };
 const productLabels = {
   ringtone: { en: 'Jaggi Brass Band ringtone', ne: 'Jaggi Brass Band रिङटोन' },
